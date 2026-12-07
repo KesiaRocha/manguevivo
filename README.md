@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/readme/banner.svg" width="100%" alt="Mangue Vivo - Engenharia de Pesca - UFC">
+<img src="assets/images/readme/banner.png" width="100%" alt="Mangue Vivo - Engenharia de Pesca - UFC">
 
 <br>
 
