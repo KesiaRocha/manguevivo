@@ -25,9 +25,7 @@ Sumário:
 </div>
 
 
-<p align="center">
-  <img src="assets/images/readme/divider.png" width="720" alt="">
-</p>
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
 
 <a name="sobre"></a>
 
@@ -37,9 +35,7 @@ O Mangue Vivo é um projeto do departamento de Engenharia de Pesca da UFC voltad
 
 O principal objetivo do projeto Mangue Vivo é conscientizar os usuários sobre a importância da preservação dos manguezais. Desenvolvido a partir de princípios de Interação Humano-Computador (IHC) e Experiência do Usuário (UX), o site utiliza a tecnologia como uma ferramenta de informação, educação e aproximação com a causa ambiental, buscando proporcionar uma experiência digital clara e envolvente.
 
-<p align="center">
-  <img src="assets/images/readme/divider.png" width="720" alt="">
-</p>
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
 
 <a name="membros"></a>
 
@@ -54,9 +50,7 @@ O principal objetivo do projeto Mangue Vivo é conscientizar os usuários sobre 
 | **Larissa do Nascimento de Oliveira** | Design                           |
 | **Richarlyson Nascimento da Silva**   | Codificação                      |
 
-<p align="center">
-  <img src="assets/images/readme/divider.png" width="720" alt="">
-</p>
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
 
 <a name="requisitos"></a>
 
@@ -91,9 +85,7 @@ O principal objetivo do projeto Mangue Vivo é conscientizar os usuários sobre 
 | RF17 | Navegar com menu fixo e atalho ao topo | Como visitante quero acessar qualquer seção do site rapidamente enquanto navego, e voltar ao topo com um clique, para me deslocar pela página com agilidade. | Concluído | |
 | RF18 | Consultar perguntas frequentes | Como visitante quero encontrar respostas para dúvidas comuns para resolver questões simples sem precisar entrar em contato. | Concluído | |
 
-<p align="center">
-  <img src="assets/images/readme/divider.png" width="720" alt="">
-</p>
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
 
 <a name="tecnologias"></a>
 
@@ -114,9 +106,7 @@ O principal objetivo do projeto Mangue Vivo é conscientizar os usuários sobre 
 * **Laragon** — Ambiente de desenvolvimento local para execução do projeto.
 * **Vercel** — Plataforma de hospedagem em nuvem para publicação e execução do sistema desenvolvido.
 
-<p align="center">
-  <img src="assets/images/readme/divider.png" width="720" alt="">
-</p>
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
 
 <a name="estrutura-de-pastas"></a>
 
@@ -249,9 +239,7 @@ projeto-mangue-vivo/
   </a>
 </p>
 
-<p align="center">
-  <img src="assets/images/readme/divider.png" width="720" alt="">
-</p>
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&width=1200&height=50&amplitude=20&frequency=2.5&layers=3&color_top=88b24e&color_bottom=88b24e&opacity=1&flip=false&gradient=true&mirror=true&animate=true&speed=10&text=&text_bottom=&text_color=ffffff&text_bottom_color=a5b4fc&text_size=28&text_bottom_size=22&text_style=normal&text_stroke_color=000000&text_stroke_width=0&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=26&text_align=middle)
 
 <a name="documento"></a>
 
